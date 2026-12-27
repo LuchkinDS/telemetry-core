@@ -1,5 +1,5 @@
 {
-    "name": "LuchkinDS/telemetry-core",
+    "name": "luchkinds/telemetry-core",
     "description": "Framework-agnostic IoT telemetry normalization, filtering, and stateful rule engine",
     "type": "library",
     "license": "MIT",
