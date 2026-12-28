@@ -1,0 +1,15 @@
+{
+  "id": "zigbee2mqtt",
+  "match": {
+    "source_regex": "#^zigbee2mqtt/(?P<device_id>[^/]+)$#"
+  },
+  "metrics": [
+    { "name": "temperature", "path": "temperature", "unit": "C" },
+    { "name": "humidity", "path": "humidity", "unit": "%" },
+    { "name": "water_leak", "path": "water_leak" }
+  ],
+  "meta": {
+    "battery": "battery",
+    "linkquality": "linkquality"
+  }
+}
