@@ -21,4 +21,21 @@ final readonly class DecoderFactory
 
         return $decoders;
     }
+
+    /**
+     * @param iterable<ProfileLoaderInterface> $loaders
+     * @return PayloadDecoderInterface[]
+     */
+    public function createFromLoaders(iterable $loaders): array
+    {
+        $decoders = [];
+
+        foreach ($loaders as $loader) {
+            foreach ($this->createFromLoader($loader) as $decoder) {
+                $decoders[] = $decoder;
+            }
+        }
+
+        return $decoders;
+    }
 }
