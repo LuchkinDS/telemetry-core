@@ -13,4 +13,9 @@ final class DecodeException extends RuntimeException implements TelemetryExcepti
     {
         return new self("Failed to decode payload using profile '{$profileId}'", 0, $previous);
     }
+
+    public static function unsupportedPayload(string $source, ?Throwable $previous = null): self
+    {
+        return new self("No decoder supports payload from source '{$source}'", 0, $previous);
+    }
 }
